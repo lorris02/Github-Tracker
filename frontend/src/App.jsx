@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Signup from "./pages/Signup";
 
 function App() {
   const [status, setStatus] = useState("checking...");
@@ -14,6 +15,7 @@ function App() {
     <main>
       <h1>GitHub Tracker</h1>
       <p>Backend status: {status}</p>
+      <Signup />
     </main>
   );
 }
