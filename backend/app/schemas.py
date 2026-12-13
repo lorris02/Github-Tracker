@@ -12,3 +12,7 @@ class UserOut(BaseModel):
     id: int
     email: EmailStr
     email_verified: bool
+
+class VerifyEmailRequest(BaseModel):
+    email: EmailStr
+    code: str = Field(pattern=r"^\d{6}$")
