@@ -4,3 +4,5 @@ sqlalchemy
 alembic
 psycopg[binary]
 pydantic-settings
+pwdlib[argon2]
+pydantic[email]
